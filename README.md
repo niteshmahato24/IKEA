@@ -42,12 +42,12 @@ __Online Retail II__, UCI Machine Learning Repository, donated by Daqing Chen. A
 | DAX	| Measures for customer counts, revenue totals, and average customer value |
 
 # Core Concepts Demonstrated
--__RFM Analysis__ — scoring customers on Recency, Frequency, and Monetary value to quantify customer worth on a comparable scale
--__Customer Segmentation__ — translating raw RFM scores into business meaningful groups (Champions, Loyal, At Risk, New, Needs Attention, Lost)
--__Churn Definition and Flagging__ — applying a fixed inactivity threshold to identify customers at risk of lapsing
--__Data Quality Handling__ — resolving mixed date formats, invalid type conversions, and duplicate detection using SQL window functions
--__Dimensional Modeling for BI__ — structuring a single unified table so multiple report pages can share one clean source without manual relationships
--__Interactive BI Design__ — slicers, bookmark based toggles, and a multi page navigation structure inside Power BI
+- __RFM Analysis__ — scoring customers on Recency, Frequency, and Monetary value to quantify customer worth on a comparable scale
+- __Customer Segmentation__ — translating raw RFM scores into business meaningful groups (Champions, Loyal, At Risk, New, Needs Attention, Lost)
+- __Churn Definition and Flagging__ — applying a fixed inactivity threshold to identify customers at risk of lapsing
+- __Data Quality Handling__ — resolving mixed date formats, invalid type conversions, and duplicate detection using SQL window functions
+- __Dimensional Modeling for BI__ — structuring a single unified table so multiple report pages can share one clean source without manual relationships
+- __Interactive BI Design__ — slicers, bookmark based toggles, and a multi page navigation structure inside Power BI
 
 # Project Workflow
 __Step 1 — Business Requirements Document.__ Defined scope, business questions, key definitions, and success criteria before any data work began.
