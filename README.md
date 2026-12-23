@@ -34,31 +34,33 @@ The business wants to identify its most valuable customers and reduce churn amon
 __Online Retail II__, UCI Machine Learning Repository, donated by Daqing Chen. A real, anonymized transactional dataset from a UK based, non store online retailer selling all occasion gift ware, covering December 2009 to December 2011. 1,067,371 raw transaction rows across two sheets. Licensed under Creative Commons Attribution 4.0 International.
 
 # Tools and Tech Stack
-Tool	Purpose in this project
-SQL Server / SSMS	Data import, cleaning, deduplication, and exploratory querying on the full 1M+ row dataset
-Python (pandas)	RFM calculation, customer scoring, segmentation logic, and churn flagging
-Jupyter Notebook	Interactive development environment for the Python analysis
-Power BI Desktop	Three page interactive dashboard: executive summary and RFM deep dive
-DAX	Measures for customer counts, revenue totals, and average customer value
-Core Concepts Demonstrated
-RFM Analysis — scoring customers on Recency, Frequency, and Monetary value to quantify customer worth on a comparable scale
-Customer Segmentation — translating raw RFM scores into business meaningful groups (Champions, Loyal, At Risk, New, Needs Attention, Lost)
-Churn Definition and Flagging — applying a fixed inactivity threshold to identify customers at risk of lapsing
-Data Quality Handling — resolving mixed date formats, invalid type conversions, and duplicate detection using SQL window functions
-Dimensional Modeling for BI — structuring a single unified table so multiple report pages can share one clean source without manual relationships
-Interactive BI Design — slicers, bookmark based toggles, and a multi page navigation structure inside Power BI
-Project Workflow
-Step 1 — Business Requirements Document. Defined scope, business questions, key definitions, and success criteria before any data work began.
+| Tool	| Purpose in this project |
+| SQL Server / SSMS |	Data import, cleaning, deduplication, and exploratory querying on the full 1M+ row dataset |
+| Python (pandas) |	RFM calculation, customer scoring, segmentation logic, and churn flagging |
+| Jupyter Notebook | Interactive development environment for the Python analysis |
+| Power BI Desktop |	Three page interactive dashboard: executive summary and RFM deep dive |
+| DAX	| Measures for customer counts, revenue totals, and average customer value |
 
-Step 2 — SQL, Data Cleaning and Exploration. Imported both raw sheets into SQL Server, corrected data types, resolved a mixed date format issue affecting over half the dataset, removed 32,907 exact duplicate rows, and validated row counts at every step against the published UCI total.
+# Core Concepts Demonstrated
+-__RFM Analysis__ — scoring customers on Recency, Frequency, and Monetary value to quantify customer worth on a comparable scale
+-__Customer Segmentation__ — translating raw RFM scores into business meaningful groups (Champions, Loyal, At Risk, New, Needs Attention, Lost)
+-__Churn Definition and Flagging__ — applying a fixed inactivity threshold to identify customers at risk of lapsing
+-__Data Quality Handling__ — resolving mixed date formats, invalid type conversions, and duplicate detection using SQL window functions
+-__Dimensional Modeling for BI__ — structuring a single unified table so multiple report pages can share one clean source without manual relationships
+-__Interactive BI Design__ — slicers, bookmark based toggles, and a multi page navigation structure inside Power BI
 
-Step 3 — Python, RFM Segmentation. Loaded the cleaned data into pandas, calculated Recency, Frequency, and Monetary value per customer, scored each customer on a 1 to 5 scale per dimension, and assigned each of the 5,881 customers to one of six segments. Added a 90 day churn flag.
+# Project Workflow
+__Step 1 — Business Requirements Document.__ Defined scope, business questions, key definitions, and success criteria before any data work began.
 
-Step 4 — Power BI, Dashboard Build. Merged the segmentation results back onto transaction level data to create a single analysis ready table, then built a three page report.
+__Step 2 — SQL, Data Cleaning and Exploration.__ Imported both raw sheets into SQL Server, corrected data types, resolved a mixed date format issue affecting over half the dataset, removed 32,907 exact duplicate rows, and validated row counts at every step against the published UCI total.
 
-Dashboard Structure
-Page 1 — Home: project title, navigation to the two report pages, and a glossary defining Recency, Frequency, Monetary, and Churned %.
+__Step 3 — Python, RFM Segmentation.__ Loaded the cleaned data into pandas, calculated Recency, Frequency, and Monetary value per customer, scored each customer on a 1 to 5 scale per dimension, and assigned each of the 5,881 customers to one of six segments. Added a 90 day churn flag.
 
-Page 2 — Business Overview: total customers, total revenue, churn %, and average customer value as headline KPIs, with a revenue/customer toggle, segment breakdowns, and month/quarter/year trend views. Filterable by month, quarter, year, country, segment, and churn status.
+__Step 4 — Power BI, Dashboard Build.__ Merged the segmentation results back onto transaction level data to create a single analysis ready table, then built a three page report.
 
-Page 3 — RFM Analysis: a segment performance summary table showing customer count, revenue, and average R/F/M score per segment, average customer value by segment, and churn % trended over time.
+# Dashboard Structure
+__Page 1 — Home:__ project title, navigation to the two report pages, and a glossary defining Recency, Frequency, Monetary, and Churned %.
+
+__Page 2 — Business Overview:__ total customers, total revenue, churn %, and average customer value as headline KPIs, with a revenue/customer toggle, segment breakdowns, and month/quarter/year trend views. Filterable by month, quarter, year, country, segment, and churn status.
+
+__Page 3 — RFM Analysis:__ a segment performance summary table showing customer count, revenue, and average R/F/M score per segment, average customer value by segment, and churn % trended over time.
