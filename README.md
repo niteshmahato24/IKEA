@@ -33,13 +33,15 @@ The business wants to identify its most valuable customers and reduce churn amon
 # Data Source
 __Online Retail II__, UCI Machine Learning Repository, donated by Daqing Chen. A real, anonymized transactional dataset from a UK based, non store online retailer selling all occasion gift ware, covering December 2009 to December 2011. 1,067,371 raw transaction rows across two sheets. Licensed under Creative Commons Attribution 4.0 International.
 
-# Tools and Tech Stack
-| Tool	| Purpose in this project |
-| SQL Server / SSMS |	Data import, cleaning, deduplication, and exploratory querying on the full 1M+ row dataset |
-| Python (pandas) |	RFM calculation, customer scoring, segmentation logic, and churn flagging |
+## Tools and Tech Stack
+
+| Tool | Purpose in this project |
+| --- | --- |
+| SQL Server / SSMS | Data import, cleaning, deduplication, and exploratory querying on the full 1M+ row dataset |
+| Python (pandas) | RFM calculation, customer scoring, segmentation logic, and churn flagging |
 | Jupyter Notebook | Interactive development environment for the Python analysis |
-| Power BI Desktop |	Three page interactive dashboard: executive summary and RFM deep dive |
-| DAX	| Measures for customer counts, revenue totals, and average customer value |
+| Power BI Desktop | Three page interactive dashboard: executive summary and RFM deep dive |
+| DAX | Measures for customer counts, revenue totals, and average customer value |
 
 # Core Concepts Demonstrated
 - __RFM Analysis__ — scoring customers on Recency, Frequency, and Monetary value to quantify customer worth on a comparable scale
