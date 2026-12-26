@@ -25,7 +25,7 @@ The business wants to identify its most valuable customers and reduce churn amon
 - What specific, concrete actions should the business take for each customer segment?
 
 # Key Findings
-- __Champions__ represent roughly 22% of the customer base but generate close to __68% of total revenue__ — a clear 80/20 concentration.
+- __Champions__ represent roughly __22%__ of the customer base but generate close to __68% of total revenue__ — a clear 80/20 concentration.
 - Overall churn sits at __50.86%__ (90 day inactivity threshold), indicating retention is a significant, not marginal, business risk.
 - Average customer value varies sharply by segment, from a few hundred for Lost customers to several thousand for Champions.
 - Revenue shows clear seasonal spikes in Q4, consistent with a gifting focused product category.
